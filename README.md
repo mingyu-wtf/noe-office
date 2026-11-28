@@ -2,6 +2,8 @@
 
 노에 사단의 오늘 현황을 한 화면에서 보는 정적 웹앱입니다. 빌드 없이 `index.html`만 열면 동작하며, GitHub Pages 같은 정적 호스팅에 그대로 올릴 수 있습니다.
 
+**바로 보기:** https://mingyu-wtf.github.io/noe-office/
+
 ## 구성
 
 ```
