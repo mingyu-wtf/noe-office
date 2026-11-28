@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>노에 사단 오피스 · 사단 운영 대시보드</title>
+<meta name="description" content="노에 사단의 오늘 현황을 한눈에 보는 오피스 대시보드" />
+<meta name="theme-color" content="#14111a" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">🏢</span>
+      <div class="brand-text">
+        <h1 id="brandTitle">노에 사단 오피스</h1>
+        <p class="brand-sub" id="brandSub">사단 운영 대시보드</p>
+      </div>
+    </div>
+    <div class="stats" id="stats" aria-label="오늘 현황 요약"></div>
+  </header>
+
+  <div class="controls">
+    <div class="filters" id="filters" role="group" aria-label="상태 필터"></div>
+    <p class="updated" id="updated"><span class="live-dot" aria-hidden="true"></span><span id="updatedLabel">업데이트 확인 중</span></p>
+  </div>
+
+  <main class="stage-wrap">
+    <div class="stage" id="stage" data-filter="all">
+      <img class="stage-bg" src="assets/office-bg.png" alt="노에 사단 오피스 탑다운 평면도" />
+      <div class="overlay" id="overlay"></div>
+      <div class="stage-loading" id="stageLoading">오피스를 준비하는 중…</div>
+    </div>
+    <p class="hint">자리를 누르면 상세 카드가 열립니다 · 위 필터로 팀을 골라보세요</p>
+  </main>
+
+  <section class="roster" aria-labelledby="rosterTitle">
+    <h2 id="rosterTitle">팀 명단 <span class="roster-count" id="rosterCount"></span></h2>
+    <div class="roster-grid" id="roster"></div>
+  </section>
+
+  <footer class="foot">
+    <span>노에 사단 오피스 · 내부 운영용 대시보드</span>
+    <span id="footUpdated"></span>
+  </footer>
+</div>
+
+<div class="backdrop" id="backdrop" hidden></div>
+
+<aside class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetName" aria-hidden="true">
+  <div class="sheet-grip" aria-hidden="true"></div>
+  <button class="sheet-close" id="sheetClose" type="button" aria-label="닫기">✕</button>
+  <div class="sheet-body" id="sheetBody"></div>
+</aside>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
